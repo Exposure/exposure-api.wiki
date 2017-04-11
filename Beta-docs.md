@@ -1,3 +1,9 @@
+Welcome to the Exposure API Beta docs. While things are quite stable, the endpoint URLs and/or response payloads may change a bit, although unlikely.
+
+Also, with the pending release of our Gallery feature, anywhere you see "story/stories", that includes gallery posts as well as our original, storytelling posts.
+
+Any questions, suggestions, or other feedback, please email kyle+api@exposure.co -- thanks and happy building.
+
 # Endpoints
 
 ## Stories
